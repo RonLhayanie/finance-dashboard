@@ -159,4 +159,3 @@ WAL mode with 14-day retention.
   still write a terminal status afterwards.
 - Supported providers are limited to those wired in `scraper.js`: Leumi, Hapoalim, Discount, Max,
   Isracard and Cal.
-- There is no test suite.
