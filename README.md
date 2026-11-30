@@ -1,3 +1,4 @@
+[README.md](https://github.com/user-attachments/files/35642334/README.md)
 # finance-dashboard
 
 A self-hosted personal finance dashboard for Israeli bank and credit card accounts. It pulls
@@ -23,7 +24,7 @@ reading first.
   server refuses to start rather than run without encryption.
 - **Credentials are decrypted only in memory**, at the moment a sync runs, and handed straight
   to the scraper. The data export never includes them.
-- **The dashboard password is hashed with scrypt** (N=16384, r=8, p=1) with a per-user random
+- **Dashboard passwords are hashed with scrypt** (N=16384, r=8, p=1) with a per-user random
   salt, and verified with `crypto.timingSafeEqual`.
 - Every route under `/api` except `/api/health` and `/api/auth` requires a session cookie.
 
