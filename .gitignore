@@ -8,3 +8,7 @@ dist/
 # Local AI-assistant workflow files, not part of the project
 .claude/
 CLAUDE.md
+
+# Local working notes, kept out of the repo
+HANDOFF.md
+docs/KNOWN_ISSUES.md

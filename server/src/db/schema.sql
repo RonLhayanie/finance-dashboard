@@ -96,8 +96,6 @@ CREATE INDEX IF NOT EXISTS idx_transactions_account_id ON transactions(account_i
 CREATE INDEX IF NOT EXISTS idx_sync_jobs_status ON sync_jobs(status);
 CREATE UNIQUE INDEX IF NOT EXISTS idx_subscriptions_account_merchant ON subscriptions(account_id, merchant);
 
-INSERT OR IGNORE INTO card_mappings (last4, account_id) VALUES ('0659', 17);
-
 INSERT OR IGNORE INTO category_labels (slug, label_he) VALUES
   ('groceries', 'מכולת'),
   ('restaurants', 'מסעדות'),
